@@ -258,6 +258,10 @@ class $AssetsIconsGen {
 class $AssetsImagesGen {
   const $AssetsImagesGen();
 
+  /// File path: assets/images/SebhaBody.png
+  AssetGenImage get sebhaBody =>
+      const AssetGenImage('assets/images/SebhaBody.png');
+
   /// File path: assets/images/bearish.png
   AssetGenImage get bearish => const AssetGenImage('assets/images/bearish.png');
 
@@ -319,6 +323,7 @@ class $AssetsImagesGen {
 
   /// List of all assets
   List<dynamic> get values => [
+    sebhaBody,
     bearish,
     bottomDecorationImg,
     hadithCardBackground,
